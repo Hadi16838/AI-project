@@ -1,0 +1,2 @@
+timestamp,brand,model,year,mileage,fuel_type,transmission,engine_size,condition,predicted_price
+2026-04-21T15:43:02,Honda,City,2015,45000.0,Petrol,Manual,1000.0,Good,2032350.28
